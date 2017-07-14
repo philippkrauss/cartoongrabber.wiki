@@ -8,6 +8,8 @@ Our main goal is to learn about [spring-integration](https://projects.spring.io/
 ## Requirements
 Following is an unordered list of requirements for the project. Where possible, the requirements should be addressed using spring-integration.
 
+### functional
+
 * The tool is a simple CLI
 * The tool should grab cartoon images from the web
 * By default, the tool grabs the cartoon of the current day
@@ -23,3 +25,7 @@ Following is an unordered list of requirements for the project. Where possible, 
 * The tool can process any number of sources at the same time
 * The sources to download can be specified as CLI parameter
 * The tool supports profiles that contain a list of sources to use
+
+### non-functional
+
+* The tool supports logging into a file
