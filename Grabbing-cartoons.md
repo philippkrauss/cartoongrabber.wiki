@@ -23,7 +23,7 @@ This section contains the base URLs and patterns for various cartoon pages. It w
 
 Name | base URL | image regex | title regex 
 --- | --- | --- | --- 
-dilbert | `http://dilbert.com/strip/<yyyy>-<mm>-<dd>` | `<meta property="og:image" content="(.*)"\/>` | `<meta property="og:title" content="(.*)"\/>`
+dilbert | `http://dilbert.com/strip/<yyyy>-<MM>-<dd>` | `<meta property="og:image" content="(.*)"\/>` | `<meta property="og:title" content="(.*)"\/>`
 zits | `http://zitscomics.com/comics/<name-of-month>-<dd>-<yyyy>` | `<meta property="og:image" content="(.*)"\/>` | no title... 
 Shit happens (ruthe.de) | `http://ruthe.de/` (does not expose any date in URL) | `<meta property="og:image" content="(.*)"\/>` | no title...
-Andy Capp | `http://www.gocomics.com/andycapp/<yyyy>/<mm>/<dd>` | `<meta property="og:image" content="(.*)"\/>` | `<meta property="og:title" content="(.*)"\/>`
+Andy Capp | `http://www.gocomics.com/andycapp/<yyyy>/<MM>/<dd>` | `<meta property="og:image" content="(.*)"\/>` | `<meta property="og:title" content="(.*)"\/>`
