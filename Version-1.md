@@ -1,0 +1,30 @@
+# Goal
+The goal of version 1 is to get the tool to download one single cartoon and store it in a filesystem location. The following is a diagram showing the spring-integration setup:
+
+![version 1](https://github.com/philippkrauss/cartoongrabber/blob/master/doc/img/cartoonGrabber-v1.jpg)
+
+# Responsibilities
+
+## CLI
+The CLI does CLI parsing and invokes the application. It is the main entry point invoked by the user
+
+## GrabberService
+The GrabberService is a spring-integration gateway. It serves as the entry point into the world of spring-integration.
+
+## inputChannel
+This channel transports objects of type String
+
+## SourceToDefinitionTransformer
+The SourceToDefinitionTransformer is a spring-integration transformer. Its task is to load the definition of a cartoon based on its name
+
+## definitionChannel
+This channel transports objects of type SourceDefinition
+
+## DefinitionToCartoonTransformer
+The DefinitionToCartoonTransformer is a spring-integration transformer. Its task is to load the actual cartoon data based on its definition
+
+## cartoonChannel
+This channel transports objects of type CartoonStrip
+
+## FileCollection
+The FileCollection is a spring-integration service-activator. Its task is to store the cartoon strip in the filesystem below a given base path.
