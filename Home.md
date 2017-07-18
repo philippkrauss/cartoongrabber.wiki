@@ -25,6 +25,7 @@ Following is an unordered list of requirements for the project. Where possible, 
 * The tool can process any number of sources at the same time
 * The sources to download can be specified as CLI parameter
 * The tool supports profiles that contain a list of sources to use
+* For development, the tool provides a way to test and troubleshoot a new source configuration
 
 ### non-functional
 
