@@ -1,3 +1,9 @@
+##### Table of Contents  
+[Version 1](#v1)  
+[Version 2](#v2)  
+  
+<a name="v1"/>
+
 # Version 1
 ## Goal
 The goal of version 1 is to get the tool to download one single cartoon and store it in a filesystem location. The following is a diagram showing the spring-integration setup:
@@ -29,6 +35,8 @@ This channel transports objects of type CartoonStrip
 
 ### FileCollection
 The FileCollection is a spring-integration service-activator. Its task is to store the cartoon strip in the filesystem below a given base path.
+
+<a name="v2"/>
 
 # Version 2
 ## Goal
