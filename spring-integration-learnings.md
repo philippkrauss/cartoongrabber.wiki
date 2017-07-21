@@ -1,1 +1,0 @@
-describe learnings on spring-integration
