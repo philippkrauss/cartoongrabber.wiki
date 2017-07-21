@@ -45,3 +45,14 @@ There are two goals for version 2:
 * An HTML backend
 
 ![version 2](https://github.com/philippkrauss/cartoongrabber/blob/master/doc/img/cartoonGrabber-v2.JPG)
+
+## New components in version 2
+
+### SourceSplitter
+The SourceSplitter is a spring-integration splitter. It splits one message containing multiple sources into multiple messages, each containing one source. It also expands the special string "all" into all available sources.
+
+### CartoonAggregator
+The CartoonAggregator is a spring-integration aggregator. It aggregates multiple cartoons into a list of cartoons, so that the backends can process them together. This is required to write all cartoons into one HTML file, as opposed to storing each cartoon individually.
+
+### HtmlCollection
+The HtmlCollection is a spring-integration service-activator. Its task is to create a HTML file referencing the cartoon URLs and store this in the filesystem below a given base path.
