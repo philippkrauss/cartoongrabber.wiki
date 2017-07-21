@@ -43,3 +43,5 @@ The FileCollection is a spring-integration service-activator. Its task is to sto
 There are two goals for version 2: 
 * The ability to process all cartoons at once 
 * An HTML backend
+
+![version 2](https://github.com/philippkrauss/cartoongrabber/blob/master/doc/img/cartoonGrabber-v2.jpg)
