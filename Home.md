@@ -3,7 +3,9 @@
 We are using this wiki to document the design principles that are used when building the cartoongrabber project. 
 
 ## Introduction
-Our main goal is to learn about [spring-integration](https://projects.spring.io/spring-integration/), so we will use as many spring-integration features as we can.
+The main goal is to learn about different technologies that we need for our daily work. 
+
+The first technology we want to use is [spring-integration](https://projects.spring.io/spring-integration/), so we will use as many spring-integration features as we can.
 
 ## Requirements
 Following is an unordered list of requirements for the project. Where possible, the requirements should be addressed using spring-integration.
