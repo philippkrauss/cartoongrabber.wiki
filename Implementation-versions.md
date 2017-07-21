@@ -42,6 +42,4 @@ The FileCollection is a spring-integration service-activator. Its task is to sto
 ## Goal
 There are two goals for version 2: 
 * The ability to process all cartoons at once 
-* Alternative backends
-  * a HTML backend
-  * an email backend.
+* An HTML backend
