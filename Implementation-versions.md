@@ -43,6 +43,7 @@ The FileCollection is a spring-integration service-activator. Its task is to sto
 There are two goals for version 2: 
 * The ability to process all cartoons at once 
 * An HTML backend
+* a proper CLI parser with help output
 
 ![version 2](https://github.com/philippkrauss/cartoongrabber/blob/master/doc/img/cartoonGrabber-v2.JPG)
 
@@ -56,3 +57,6 @@ The CartoonAggregator is a spring-integration aggregator. It aggregates multiple
 
 ### HtmlCollection
 The HtmlCollection is a spring-integration service-activator. Its task is to create a HTML file referencing the cartoon URLs and store this in the filesystem below a given base path.
+
+### CLI parsing
+CLI parsing is done using [jopt-simple](https://pholser.github.io/jopt-simple/), for its integration into spring
