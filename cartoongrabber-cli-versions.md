@@ -1,6 +1,11 @@
 ##### Table of Contents  
 [Version 1](#v1)  
 [Version 2](#v2)  
+
+This is the initial design of the cartoongrabber-cli:
+
+![initial design](https://github.com/philippkrauss/cartoongrabber/blob/master/doc/img/initialdesign.JPG)
+
   
 <a name="v1"/>
 
