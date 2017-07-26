@@ -5,6 +5,5 @@ A first shot at the solution will be a spring boot web application with on the f
 The following is an unordered list of issues in the current state:
 
 * page is generated on-the-fly, but this takes a long time. This was OK for a CLI, but not for a web page
-* logging does not work yet
 * introducing yet another template engine (thymeleaf), while there is already one in use (apache velocity)
 * InMemoryCartoonCollector is most probably not thread safe at all
