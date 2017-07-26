@@ -11,3 +11,6 @@ Contents of this wiki:
 
 [[Cartoongrabber CLI versions|cartoongrabber cli versions]] - the initial CLI version of the grabber
 
+[[Cartoongrabber web versions|cartoongrabber web versions]] - the web version of the grabber
+
+[[Heroku integration|heroku integration]] - information on how the integration with heroku works
