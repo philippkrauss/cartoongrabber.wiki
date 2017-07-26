@@ -4,3 +4,12 @@ Access to the website can take some seconds, because free heroku version shuts d
 
 The following needed to be done to configure the integration into heroku:
 
+1. Sign up at [Heroku](https://www.heroku.com)
+1. create a new heroku app
+1. link the heroku app to this github.
+   1. as an alternative, the heroku git can be used as a remote
+1. create the file 'Procfile' in the root of the repository. This file contains the call that heroku needs to perform to start the application. 
+   1. Since this is a web application, the port needs to be properly mapped. The Procfile uses the variable $PORT, which is set by heroku.
+1. The default gradle task did not match in this case, therefore it was necessary to set the variable `GRADLE_TASK=:cartoongrabber-web:build` inside the heroku app
+
+After performing those steps, a click to the "Deploy branch" button in the heroku app will start the app.
