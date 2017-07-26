@@ -1,8 +1,9 @@
-##### Table of Contents  
-[Requirements](#requirements)
+### Table of Contents  
+[Requirements](#requirements)  
 [Version 1](#v1)  
-[Version 2](#v2)  
+[Version 2](#v2) 
 
+***
 <a name="requirements"/>
 
 # Requirements
