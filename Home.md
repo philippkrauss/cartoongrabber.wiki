@@ -14,3 +14,5 @@ Contents of this wiki:
 [[Cartoongrabber web versions|cartoongrabber web versions]] - the web version of the grabber
 
 [[Heroku integration|heroku integration]] - information on how the integration with heroku works
+
+[[Redis|redis]] - info about how redis is integrated into the project
