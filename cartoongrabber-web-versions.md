@@ -9,3 +9,5 @@ A first shot at the solution is a spring boot web application with on the fly HT
 A second, more sophisticated version of the web based solution is actually a combination of the CLI and the web. It consists of a [redis](https://redis.io/) backend that stores the cartoons inside a redis. Heroku provides a free redis addon which can very easily be integrated. See page [[redis]] for more info about how redis is used and how to set it up locally.
 
 In addition to the redis addon, the second version also uses the scheduler addon to trigger download of new cartoons once a day.
+
+As an entry point to the web application, you can browse to the root URL. From there, you are directed to a controller that lists the available dates. That page also contains links to the cartoons for those dates.
