@@ -1,6 +1,9 @@
 # What is redis
 [Redis](https://redis.io/) is an in-memory key value store. It can be compared to a giant Java HashMap that stores String keys and different datatypes as values. The datatypes that are used by cartoongrabber are string, integer, set and hash.
 
+# How to get redis
+You can either install redis yourself on a linux machine, or you can get a docker image. Redis is not natively available for windows, but docker images are a good alternative here. [This](https://store.docker.com/images/redis) image was used while developing.
+
 # Concepts and datastructures
 Since redis is not a traditional SQL database, some concepts specific to key value stores need to be applied. There is no such thing as a table, everything is addressed by its key. Therefore, keys are composed in a way that makes them "feel" like tables. For example, all cartoons are stored in keys labeled "cartoon:<id>".
 
