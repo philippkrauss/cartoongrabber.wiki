@@ -12,5 +12,5 @@ Housekeeping is an important task when dealing with redis. Since it is an in-mem
 In case of cartoongrabber, keys are deleted manually. On each insert, the grabber checks if it needs to delete some old cartoons.
 
 # Data model
-
-An integer counter "next_cartoon_id" provides unique ids for new cartoons.
+The following diagram illustrates the data model used by cartoongrabber:
+![initial design](https://github.com/philippkrauss/cartoongrabber/blob/master/doc/img/datamodel.JPG)
