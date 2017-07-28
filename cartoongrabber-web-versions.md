@@ -11,3 +11,5 @@ A second, more sophisticated version of the web based solution is actually a com
 In addition to the redis addon, the second version also uses the scheduler addon to trigger download of new cartoons once a day.
 
 As an entry point to the web application, you can browse to the root URL. From there, you are directed to a controller that lists the available dates. That page also contains links to the cartoons for those dates.
+
+HTML is still very limited in this version - the main focus was not on making it look nice, but on making it work well :-)
