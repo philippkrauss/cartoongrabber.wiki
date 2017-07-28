@@ -16,3 +16,6 @@ The following diagram illustrates the data model used by cartoongrabber:
 
 ![initial design](https://github.com/philippkrauss/cartoongrabber/blob/master/doc/img/datamodel.JPG)
 
+The set "dates" can be used as an entry point into the data. From here it is possible to reach all other elements by following the links and knowing how the keys are constructed.
+
+To make sure that we don't store too much data, the dates set is limited to 30 elements. Whenever a new element is added, the code checks if it is over the limit and manually identifies and deletes all keys that need to be deleted.
