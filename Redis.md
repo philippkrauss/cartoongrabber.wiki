@@ -13,4 +13,6 @@ In case of cartoongrabber, keys are deleted manually. On each insert, the grabbe
 
 # Data model
 The following diagram illustrates the data model used by cartoongrabber:
+
 ![initial design](https://github.com/philippkrauss/cartoongrabber/blob/master/doc/img/datamodel.JPG)
+
