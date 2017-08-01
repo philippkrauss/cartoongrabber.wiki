@@ -1,6 +1,8 @@
 # Motivation
 Docker was already used early while developing the cartoongrabber as a way to run redis on a windows machine. Therefore, it made sense to explore this topic more.
 
+I am still learning about docker. I will update this page with new info whenever I have something.
+
 # Containers
 ## cartoongrabber-web
 The cartoongrabber-web project, being a standalone web app, is a very good fit for a docker container. A simple dockerfile in the project root turns this component into a docker container.
