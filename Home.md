@@ -16,3 +16,5 @@ Contents of this wiki:
 [[Heroku integration|heroku integration]] - information on how the integration with heroku works
 
 [[Redis|redis]] - info about how redis is integrated into the project
+
+[[Docker|docker]] - info about what the project does with docker
