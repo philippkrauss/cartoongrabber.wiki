@@ -14,3 +14,9 @@ The current coverage percentage is also available to be linked into the readme. 
 [![Code Coverage](https://img.shields.io/codecov/c/github/philippkrauss/cartoongrabber/master.svg)](https://codecov.io/github/philippkrauss/cartoongrabber?branch=master)
 
 It is available here: https://img.shields.io/codecov/c/github/philippkrauss/cartoongrabber/master.svg
+
+Apart from signing up at codecov.io, the only thing that was necessary on travis side was to add the following lines to .travis.yml:
+
+    after_success:
+      - bash <(curl -s https://codecov.io/bash)
+
