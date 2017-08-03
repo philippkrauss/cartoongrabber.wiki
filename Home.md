@@ -18,3 +18,5 @@ Contents of this wiki:
 [[Redis|redis]] - info about how redis is integrated into the project
 
 [[Docker|docker]] - info about what the project does with docker
+
+[[CI|ci]] - info about the continuous integration approach
